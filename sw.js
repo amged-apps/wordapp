@@ -1,4 +1,4 @@
-const CACHE = 'word-app-v1';
+const CACHE = 'word-app-v2';
 const SHELL = [
     './',
     './index.html',
