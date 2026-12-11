@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كلمة واحدة: معناها وجملها</title>
+<meta name="description" content="اكتب كلمة إنجليزي أو ألماني، والتطبيق يقراها بصوت عالي، ويقولك معناها بالعربي ونوعها، ويحطها في تلات جمل.">
+<meta name="theme-color" content="#73a89a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="كلمة">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="app">
+    <header class="head">
+        <h1>كلمة واحدة: معناها وجملها</h1>
+        <p class="intro">اكتب كلمة، والتطبيق يقراها بصوت عالي، ويقولك معناها بالعربي ونوعها، ويحطها في تلات جمل.</p>
+    </header>
+
+    <section class="controls">
+        <div class="langs" role="group" aria-label="اللغة">
+            <button class="lang is-on" data-lang="en" type="button">إنجليزي</button>
+            <button class="lang" data-lang="de" type="button">ألماني</button>
+        </div>
+        <label class="field-label" for="word" id="word-label">اكتب الكلمة بالإنجليزي</label>
+        <input id="word" type="text" dir="ltr" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="book">
+        <button id="go" class="primary" type="button">اشرح الكلمة</button>
+        <div class="chips" id="chips"></div>
+    </section>
+
+    <section id="out" class="out" aria-live="polite"></section>
+
+    <footer class="foot">
+        المعاني ونوع الكلمة والأمثلة من قاموس ويكشنري وdictionaryapi.dev، والترجمة آلية. الجمل المكتوب عليها «جملة توضيحية من عندنا» مكتوبة عندنا للتوضيح، مش مقتبسة من القاموس. الكلمة اللي مش موجودة في القاموس مابتتخترعش.
+    </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
