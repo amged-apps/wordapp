@@ -163,6 +163,13 @@ function render() {
     }
     out.appendChild(kind);
 
+    if (result.dictionaryFound === false) {
+        const offlineNote = el('div', 'note');
+        offlineNote.appendChild(el('strong', null, 'مفيش نت دلوقتي'));
+        offlineNote.appendChild(el('span', null, 'الكلمة دي من قائمة الكلمات المحفوظة جوه التطبيق. الترجمة والجمل من القاموس محتاجة إنترنت.')));
+        out.appendChild(offlineNote);
+    }
+
     if (result.forms && result.forms.length) {
         const formsBlock = el('div', 'block purple');
         formsBlock.appendChild(el('span', 'block-label', 'صيغ الكلمة'));
